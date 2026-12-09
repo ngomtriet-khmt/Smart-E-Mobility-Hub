@@ -1,0 +1,35 @@
+/**
+ * Trạng thái màn hình của các luồng nhiều bước (state-chart trong Sub 3, đặt ở student-app/state).
+ */
+export enum ReservationStep {
+  SELECT_HUB = 'SELECT_HUB',
+  SELECT_RESOURCE = 'SELECT_RESOURCE',
+  DETAIL = 'DETAIL',
+  CONFIRM = 'CONFIRM',
+  SUBMITTING = 'SUBMITTING',
+  SUCCESS = 'SUCCESS',
+  UNAVAILABLE = 'UNAVAILABLE',
+  UNVERIFIED = 'UNVERIFIED',
+}
+
+export enum PickupStep {
+  SCANNING = 'SCANNING',
+  CONFIRM = 'CONFIRM',
+  CONFLICT = 'CONFLICT',
+  UNLOCKING = 'UNLOCKING',
+  REJECTED = 'REJECTED',
+  UNLOCK_FAILED = 'UNLOCK_FAILED',
+  RESERVED_LOCATION = 'RESERVED_LOCATION',
+}
+
+export enum ReturnStep {
+  CHECKING = 'CHECKING',
+  CONFIRM = 'CONFIRM',
+  LOCKING = 'LOCKING',
+  LOCK_RETRY = 'LOCK_RETRY',
+  SUCCESS = 'SUCCESS',
+  LOCK_FAILED = 'LOCK_FAILED',
+  HUB_FULL = 'HUB_FULL',
+  OUTSIDE_HUB = 'OUTSIDE_HUB',
+  IOT_ERROR = 'IOT_ERROR',
+}

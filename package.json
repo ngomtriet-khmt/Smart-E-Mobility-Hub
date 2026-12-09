@@ -1,0 +1,14 @@
+{
+  "name": "e-smarthub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart E-Mobility Hub (HK261 – Nhóm A01_09): e-SmartHub Server, What-if Engine, Operator Web Portal, Student Mobile App",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix operator-portal install && npm --prefix student-app install",
+    "server": "npm --prefix server run start:dev",
+    "portal": "npm --prefix operator-portal run dev",
+    "student": "npm --prefix student-app run start",
+    "student:web": "npm --prefix student-app run web",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix operator-portal run typecheck && npm --prefix student-app run typecheck"
+  }
+}

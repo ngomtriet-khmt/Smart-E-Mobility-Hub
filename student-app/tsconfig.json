@@ -1,0 +1,20 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "noUnusedLocals": true,
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@ehub/ui-common": [
+        "../ui-common/src"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "../ui-common/src/**/*.ts"
+  ]
+}

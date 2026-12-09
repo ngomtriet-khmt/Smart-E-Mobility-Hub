@@ -1,0 +1,11 @@
+{
+  "name": "@ehub/ui-common",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Thư viện TypeScript dùng chung cho student-app và operator-portal: kiểu dữ liệu API, api-client, i18n, theme, BaseUI, LoginUI",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}

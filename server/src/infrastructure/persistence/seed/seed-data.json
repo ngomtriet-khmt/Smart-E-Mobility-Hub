@@ -1,0 +1,6679 @@
+{
+  "version": 1,
+  "generatedFor": "Smart E-Mobility Hub – MVP demo (Submission 4)",
+  "hubs": [
+    {
+      "hubId": "H01",
+      "name": "Metro ĐHQG",
+      "locationName": "Ga ĐHQG · Lối A",
+      "latitude": 10.87,
+      "longitude": 106.804,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 60
+    },
+    {
+      "hubId": "H02",
+      "name": "Ký túc xá khu A",
+      "locationName": "Cổng chính KTX A",
+      "latitude": 10.883,
+      "longitude": 106.806,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 50
+    },
+    {
+      "hubId": "H03",
+      "name": "Ký túc xá khu B",
+      "locationName": "Nhà B1 · KTX B",
+      "latitude": 10.8835,
+      "longitude": 106.7955,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 60
+    },
+    {
+      "hubId": "H04",
+      "name": "ĐH Bách khoa",
+      "locationName": "Cơ sở Dĩ An",
+      "latitude": 10.8805,
+      "longitude": 106.8085,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 50
+    },
+    {
+      "hubId": "H05",
+      "name": "ĐH Khoa học Tự nhiên",
+      "locationName": "Cổng Linh Trung",
+      "latitude": 10.8755,
+      "longitude": 106.7995,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 40
+    },
+    {
+      "hubId": "H06",
+      "name": "ĐH KHXH & Nhân văn",
+      "locationName": "Sảnh nhà điều hành",
+      "latitude": 10.8722,
+      "longitude": 106.8016,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 40
+    },
+    {
+      "hubId": "H07",
+      "name": "ĐH Quốc tế",
+      "locationName": "Sân nhà A",
+      "latitude": 10.8775,
+      "longitude": 106.8012,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 45
+    },
+    {
+      "hubId": "H08",
+      "name": "ĐH Công nghệ Thông tin",
+      "locationName": "Cổng chính UIT",
+      "latitude": 10.8698,
+      "longitude": 106.799,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 50
+    },
+    {
+      "hubId": "H09",
+      "name": "ĐH Kinh tế – Luật",
+      "locationName": "Sảnh học thuật",
+      "latitude": 10.8705,
+      "longitude": 106.795,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 40
+    },
+    {
+      "hubId": "H10",
+      "name": "Thư viện Trung tâm",
+      "locationName": "Quảng trường TV",
+      "latitude": 10.876,
+      "longitude": 106.803,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 40
+    },
+    {
+      "hubId": "H11",
+      "name": "Khu dịch vụ sinh viên",
+      "locationName": "Trục dịch vụ D1",
+      "latitude": 10.879,
+      "longitude": 106.805,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 45
+    },
+    {
+      "hubId": "H12",
+      "name": "Nhà điều hành ĐHQG",
+      "locationName": "Sảnh trung tâm",
+      "latitude": 10.8738,
+      "longitude": 106.806,
+      "radiusMeters": 60,
+      "totalParkingCapacity": 40
+    }
+  ],
+  "chargingPoints": [
+    {
+      "pointId": "H01-CS-01",
+      "hubId": "H01",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H01-CS-02",
+      "hubId": "H01",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H01-CS-03",
+      "hubId": "H01",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H01-CS-04",
+      "hubId": "H01",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H01-CS-05",
+      "hubId": "H01",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H01-CS-06",
+      "hubId": "H01",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H02-CS-01",
+      "hubId": "H02",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H02-CS-02",
+      "hubId": "H02",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H02-CS-03",
+      "hubId": "H02",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H02-CS-04",
+      "hubId": "H02",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H02-CS-05",
+      "hubId": "H02",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H02-CS-06",
+      "hubId": "H02",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H03-CS-01",
+      "hubId": "H03",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H03-CS-02",
+      "hubId": "H03",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H03-CS-03",
+      "hubId": "H03",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H03-CS-04",
+      "hubId": "H03",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H03-CS-05",
+      "hubId": "H03",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H03-CS-06",
+      "hubId": "H03",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H04-CS-01",
+      "hubId": "H04",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H04-CS-02",
+      "hubId": "H04",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H04-CS-03",
+      "hubId": "H04",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H04-CS-04",
+      "hubId": "H04",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H04-CS-05",
+      "hubId": "H04",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H04-CS-06",
+      "hubId": "H04",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H05-CS-01",
+      "hubId": "H05",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H05-CS-02",
+      "hubId": "H05",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H05-CS-03",
+      "hubId": "H05",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H05-CS-04",
+      "hubId": "H05",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H05-CS-05",
+      "hubId": "H05",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": true
+    },
+    {
+      "pointId": "H05-CS-06",
+      "hubId": "H05",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": true
+    },
+    {
+      "pointId": "H06-CS-01",
+      "hubId": "H06",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H06-CS-02",
+      "hubId": "H06",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H06-CS-03",
+      "hubId": "H06",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H06-CS-04",
+      "hubId": "H06",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H06-CS-05",
+      "hubId": "H06",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H06-CS-06",
+      "hubId": "H06",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H07-CS-01",
+      "hubId": "H07",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H07-CS-02",
+      "hubId": "H07",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H07-CS-03",
+      "hubId": "H07",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H07-CS-04",
+      "hubId": "H07",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H07-CS-05",
+      "hubId": "H07",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H07-CS-06",
+      "hubId": "H07",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H08-CS-01",
+      "hubId": "H08",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H08-CS-02",
+      "hubId": "H08",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H08-CS-03",
+      "hubId": "H08",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H08-CS-04",
+      "hubId": "H08",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H08-CS-05",
+      "hubId": "H08",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H08-CS-06",
+      "hubId": "H08",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H09-CS-01",
+      "hubId": "H09",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H09-CS-02",
+      "hubId": "H09",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H09-CS-03",
+      "hubId": "H09",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H09-CS-04",
+      "hubId": "H09",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H09-CS-05",
+      "hubId": "H09",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H09-CS-06",
+      "hubId": "H09",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H10-CS-01",
+      "hubId": "H10",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H10-CS-02",
+      "hubId": "H10",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H10-CS-03",
+      "hubId": "H10",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H10-CS-04",
+      "hubId": "H10",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H10-CS-05",
+      "hubId": "H10",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H10-CS-06",
+      "hubId": "H10",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H11-CS-01",
+      "hubId": "H11",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H11-CS-02",
+      "hubId": "H11",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H11-CS-03",
+      "hubId": "H11",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H11-CS-04",
+      "hubId": "H11",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H11-CS-05",
+      "hubId": "H11",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H11-CS-06",
+      "hubId": "H11",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H12-CS-01",
+      "hubId": "H12",
+      "pointCode": "CS-01",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H12-CS-02",
+      "hubId": "H12",
+      "pointCode": "CS-02",
+      "powerKw": 7.4,
+      "faulty": false
+    },
+    {
+      "pointId": "H12-CS-03",
+      "hubId": "H12",
+      "pointCode": "CS-03",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H12-CS-04",
+      "hubId": "H12",
+      "pointCode": "CS-04",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H12-CS-05",
+      "hubId": "H12",
+      "pointCode": "CS-05",
+      "powerKw": 3.6,
+      "faulty": false
+    },
+    {
+      "pointId": "H12-CS-06",
+      "hubId": "H12",
+      "pointCode": "CS-06",
+      "powerKw": 3.6,
+      "faulty": false
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicleId": "EV-012",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 702.77",
+      "batteryLevel": 82,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-012",
+      "smartLockId": "LK-EV-012",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-027",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 564.93",
+      "batteryLevel": 68,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-027",
+      "smartLockId": "LK-EV-027",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-018",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 504.94",
+      "batteryLevel": 76,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-018",
+      "smartLockId": "LK-EB-018",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-031",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 680.13",
+      "batteryLevel": 9,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-031",
+      "smartLockId": "LK-EV-031",
+      "hubId": "H01",
+      "status": "NEEDS_CHARGING"
+    },
+    {
+      "vehicleId": "XE-108",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 586.23",
+      "batteryLevel": 54,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-108",
+      "smartLockId": "LK-XE-108",
+      "hubId": "H01",
+      "status": "NEEDS_INSPECTION"
+    },
+    {
+      "vehicleId": "EB-301",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 800.54",
+      "batteryLevel": 81,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-301",
+      "smartLockId": "LK-EB-301",
+      "hubId": "H01",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-302",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 288.32",
+      "batteryLevel": 77,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-302",
+      "smartLockId": "LK-EB-302",
+      "hubId": "H01",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-101",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 555.80",
+      "batteryLevel": 67,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-101",
+      "smartLockId": "LK-EV-101",
+      "hubId": "H01",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-303",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 780.98",
+      "batteryLevel": 38,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-303",
+      "smartLockId": "LK-EB-303",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-102",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 240.98",
+      "batteryLevel": 93,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-102",
+      "smartLockId": "LK-EV-102",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-103",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 939.69",
+      "batteryLevel": 60,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-103",
+      "smartLockId": "LK-EV-103",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-304",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 621.92",
+      "batteryLevel": 68,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-304",
+      "smartLockId": "LK-EB-304",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-104",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 752.58",
+      "batteryLevel": 70,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-104",
+      "smartLockId": "LK-EV-104",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-305",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 274.26",
+      "batteryLevel": 50,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-305",
+      "smartLockId": "LK-EB-305",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-306",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 597.61",
+      "batteryLevel": 48,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-306",
+      "smartLockId": "LK-EB-306",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-105",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 613.61",
+      "batteryLevel": 76,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-105",
+      "smartLockId": "LK-EV-105",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-106",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 165.93",
+      "batteryLevel": 91,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-106",
+      "smartLockId": "LK-EV-106",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-107",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 694.28",
+      "batteryLevel": 38,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-107",
+      "smartLockId": "LK-EV-107",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-307",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 232.22",
+      "batteryLevel": 51,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-307",
+      "smartLockId": "LK-EB-307",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-308",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 936.10",
+      "batteryLevel": 88,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-308",
+      "smartLockId": "LK-EB-308",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-309",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 842.95",
+      "batteryLevel": 93,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-309",
+      "smartLockId": "LK-EB-309",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-310",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 145.29",
+      "batteryLevel": 63,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-310",
+      "smartLockId": "LK-EB-310",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-311",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 341.17",
+      "batteryLevel": 38,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-311",
+      "smartLockId": "LK-EB-311",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-108",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 913.78",
+      "batteryLevel": 74,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-108",
+      "smartLockId": "LK-EV-108",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-109",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 582.89",
+      "batteryLevel": 93,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-109",
+      "smartLockId": "LK-EV-109",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-110",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 998.88",
+      "batteryLevel": 63,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-110",
+      "smartLockId": "LK-EV-110",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-312",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 969.62",
+      "batteryLevel": 92,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-312",
+      "smartLockId": "LK-EB-312",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-313",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 767.92",
+      "batteryLevel": 36,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-313",
+      "smartLockId": "LK-EB-313",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-314",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 775.95",
+      "batteryLevel": 60,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-314",
+      "smartLockId": "LK-EB-314",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-315",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 567.44",
+      "batteryLevel": 73,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-315",
+      "smartLockId": "LK-EB-315",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-111",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 445.18",
+      "batteryLevel": 44,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-111",
+      "smartLockId": "LK-EV-111",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-112",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 921.11",
+      "batteryLevel": 57,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-112",
+      "smartLockId": "LK-EV-112",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-316",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 665.95",
+      "batteryLevel": 44,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-316",
+      "smartLockId": "LK-EB-316",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-113",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 896.44",
+      "batteryLevel": 35,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-113",
+      "smartLockId": "LK-EV-113",
+      "hubId": "H01",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-044",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 430.65",
+      "batteryLevel": 28,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-044",
+      "smartLockId": "LK-EV-044",
+      "hubId": "H02",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-072",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 887.35",
+      "batteryLevel": 47,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-072",
+      "smartLockId": "LK-EB-072",
+      "hubId": "H02",
+      "status": "NEEDS_INSPECTION"
+    },
+    {
+      "vehicleId": "EV-114",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 688.67",
+      "batteryLevel": 34,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-114",
+      "smartLockId": "LK-EV-114",
+      "hubId": "H02",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-115",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 275.26",
+      "batteryLevel": 12,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-115",
+      "smartLockId": "LK-EV-115",
+      "hubId": "H02",
+      "status": "NEEDS_CHARGING"
+    },
+    {
+      "vehicleId": "EB-317",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 742.13",
+      "batteryLevel": 15,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-317",
+      "smartLockId": "LK-EB-317",
+      "hubId": "H02",
+      "status": "NEEDS_CHARGING"
+    },
+    {
+      "vehicleId": "EB-318",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 907.48",
+      "batteryLevel": 44,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-318",
+      "smartLockId": "LK-EB-318",
+      "hubId": "H02",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-319",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 253.87",
+      "batteryLevel": 62,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-319",
+      "smartLockId": "LK-EB-319",
+      "hubId": "H02",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-320",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 252.93",
+      "batteryLevel": 56,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-320",
+      "smartLockId": "LK-EB-320",
+      "hubId": "H02",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "XE-B021",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 551.27",
+      "batteryLevel": 96,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-B021",
+      "smartLockId": "LK-XE-B021",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "XE-B008",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 688.69",
+      "batteryLevel": 93,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-B008",
+      "smartLockId": "LK-XE-B008",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "XE-B032",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 511.22",
+      "batteryLevel": 91,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-B032",
+      "smartLockId": "LK-XE-B032",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "XE-B015",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 931.79",
+      "batteryLevel": 88,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-B015",
+      "smartLockId": "LK-XE-B015",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "XE-B027",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 798.48",
+      "batteryLevel": 85,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-B027",
+      "smartLockId": "LK-XE-B027",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "XE-B011",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 401.93",
+      "batteryLevel": 82,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-B011",
+      "smartLockId": "LK-XE-B011",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "XE-B019",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 743.87",
+      "batteryLevel": 79,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-B019",
+      "smartLockId": "LK-XE-B019",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-321",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 465.59",
+      "batteryLevel": 46,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-321",
+      "smartLockId": "LK-EB-321",
+      "hubId": "H03",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-322",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 353.84",
+      "batteryLevel": 76,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-322",
+      "smartLockId": "LK-EB-322",
+      "hubId": "H03",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-116",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 400.81",
+      "batteryLevel": 82,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-116",
+      "smartLockId": "LK-EV-116",
+      "hubId": "H03",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-323",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 458.54",
+      "batteryLevel": 35,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-323",
+      "smartLockId": "LK-EB-323",
+      "hubId": "H03",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-117",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 890.15",
+      "batteryLevel": 67,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-117",
+      "smartLockId": "LK-EV-117",
+      "hubId": "H03",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-118",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 137.34",
+      "batteryLevel": 13,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-118",
+      "smartLockId": "LK-EV-118",
+      "hubId": "H03",
+      "status": "NEEDS_CHARGING"
+    },
+    {
+      "vehicleId": "EB-324",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 697.75",
+      "batteryLevel": 67,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-324",
+      "smartLockId": "LK-EB-324",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-325",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 331.19",
+      "batteryLevel": 64,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-325",
+      "smartLockId": "LK-EB-325",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-326",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 533.24",
+      "batteryLevel": 66,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-326",
+      "smartLockId": "LK-EB-326",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-327",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 549.39",
+      "batteryLevel": 36,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-327",
+      "smartLockId": "LK-EB-327",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-119",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 935.79",
+      "batteryLevel": 86,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-119",
+      "smartLockId": "LK-EV-119",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-328",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 313.62",
+      "batteryLevel": 93,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-328",
+      "smartLockId": "LK-EB-328",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-120",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 412.79",
+      "batteryLevel": 87,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-120",
+      "smartLockId": "LK-EV-120",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-329",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 807.52",
+      "batteryLevel": 43,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-329",
+      "smartLockId": "LK-EB-329",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-121",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 396.24",
+      "batteryLevel": 45,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-121",
+      "smartLockId": "LK-EV-121",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-122",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 776.64",
+      "batteryLevel": 89,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-122",
+      "smartLockId": "LK-EV-122",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-123",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 710.52",
+      "batteryLevel": 95,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-123",
+      "smartLockId": "LK-EV-123",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-330",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 952.23",
+      "batteryLevel": 84,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-330",
+      "smartLockId": "LK-EB-330",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-331",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 206.92",
+      "batteryLevel": 61,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-331",
+      "smartLockId": "LK-EB-331",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-332",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 318.43",
+      "batteryLevel": 66,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-332",
+      "smartLockId": "LK-EB-332",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-333",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 321.92",
+      "batteryLevel": 43,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-333",
+      "smartLockId": "LK-EB-333",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-334",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 250.93",
+      "batteryLevel": 96,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-334",
+      "smartLockId": "LK-EB-334",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-124",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 960.36",
+      "batteryLevel": 33,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-124",
+      "smartLockId": "LK-EV-124",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-125",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 901.66",
+      "batteryLevel": 56,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-125",
+      "smartLockId": "LK-EV-125",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-126",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 566.25",
+      "batteryLevel": 43,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-126",
+      "smartLockId": "LK-EV-126",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-335",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 357.33",
+      "batteryLevel": 74,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-335",
+      "smartLockId": "LK-EB-335",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-127",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 984.23",
+      "batteryLevel": 39,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-127",
+      "smartLockId": "LK-EV-127",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-128",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 888.44",
+      "batteryLevel": 69,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-128",
+      "smartLockId": "LK-EV-128",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-129",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 266.10",
+      "batteryLevel": 54,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-129",
+      "smartLockId": "LK-EV-129",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-336",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 674.43",
+      "batteryLevel": 36,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-336",
+      "smartLockId": "LK-EB-336",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-130",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 340.67",
+      "batteryLevel": 64,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-130",
+      "smartLockId": "LK-EV-130",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-131",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 478.95",
+      "batteryLevel": 92,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-131",
+      "smartLockId": "LK-EV-131",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-132",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 225.29",
+      "batteryLevel": 46,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-132",
+      "smartLockId": "LK-EV-132",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-337",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 231.51",
+      "batteryLevel": 53,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-337",
+      "smartLockId": "LK-EB-337",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-133",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 727.70",
+      "batteryLevel": 77,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-133",
+      "smartLockId": "LK-EV-133",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-338",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 100.96",
+      "batteryLevel": 50,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-338",
+      "smartLockId": "LK-EB-338",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-134",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 286.62",
+      "batteryLevel": 75,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-134",
+      "smartLockId": "LK-EV-134",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-135",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 733.75",
+      "batteryLevel": 76,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-135",
+      "smartLockId": "LK-EV-135",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-339",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 383.85",
+      "batteryLevel": 61,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-339",
+      "smartLockId": "LK-EB-339",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-136",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 780.96",
+      "batteryLevel": 89,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-136",
+      "smartLockId": "LK-EV-136",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-137",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 996.92",
+      "batteryLevel": 40,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-137",
+      "smartLockId": "LK-EV-137",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-340",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 499.90",
+      "batteryLevel": 32,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-340",
+      "smartLockId": "LK-EB-340",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-341",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 689.37",
+      "batteryLevel": 35,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-341",
+      "smartLockId": "LK-EB-341",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-342",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 964.25",
+      "batteryLevel": 41,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-342",
+      "smartLockId": "LK-EB-342",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-343",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 970.94",
+      "batteryLevel": 77,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-343",
+      "smartLockId": "LK-EB-343",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-344",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 933.44",
+      "batteryLevel": 56,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-344",
+      "smartLockId": "LK-EB-344",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-345",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 858.25",
+      "batteryLevel": 89,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-345",
+      "smartLockId": "LK-EB-345",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-346",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 440.89",
+      "batteryLevel": 69,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-346",
+      "smartLockId": "LK-EB-346",
+      "hubId": "H03",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-207",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 594.31",
+      "batteryLevel": 15,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-207",
+      "smartLockId": "LK-EB-207",
+      "hubId": "H04",
+      "status": "NEEDS_CHARGING"
+    },
+    {
+      "vehicleId": "EV-138",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 436.98",
+      "batteryLevel": 82,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-138",
+      "smartLockId": "LK-EV-138",
+      "hubId": "H04",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-139",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 274.18",
+      "batteryLevel": 79,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-139",
+      "smartLockId": "LK-EV-139",
+      "hubId": "H04",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-140",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 860.20",
+      "batteryLevel": 63,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-140",
+      "smartLockId": "LK-EV-140",
+      "hubId": "H04",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-141",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 102.46",
+      "batteryLevel": 35,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-141",
+      "smartLockId": "LK-EV-141",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-142",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 131.98",
+      "batteryLevel": 52,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-142",
+      "smartLockId": "LK-EV-142",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-143",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 179.89",
+      "batteryLevel": 55,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-143",
+      "smartLockId": "LK-EV-143",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-144",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 893.33",
+      "batteryLevel": 64,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-144",
+      "smartLockId": "LK-EV-144",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-347",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 914.63",
+      "batteryLevel": 45,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-347",
+      "smartLockId": "LK-EB-347",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-145",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 651.33",
+      "batteryLevel": 59,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-145",
+      "smartLockId": "LK-EV-145",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-348",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 101.76",
+      "batteryLevel": 54,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-348",
+      "smartLockId": "LK-EB-348",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-349",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 363.34",
+      "batteryLevel": 34,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-349",
+      "smartLockId": "LK-EB-349",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-350",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 133.25",
+      "batteryLevel": 69,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-350",
+      "smartLockId": "LK-EB-350",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-351",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 977.87",
+      "batteryLevel": 60,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-351",
+      "smartLockId": "LK-EB-351",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-352",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 298.32",
+      "batteryLevel": 59,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-352",
+      "smartLockId": "LK-EB-352",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-146",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 435.67",
+      "batteryLevel": 97,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-146",
+      "smartLockId": "LK-EV-146",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-353",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 414.33",
+      "batteryLevel": 34,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-353",
+      "smartLockId": "LK-EB-353",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-147",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 476.14",
+      "batteryLevel": 36,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-147",
+      "smartLockId": "LK-EV-147",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-354",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 124.73",
+      "batteryLevel": 72,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-354",
+      "smartLockId": "LK-EB-354",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-148",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 863.57",
+      "batteryLevel": 74,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-148",
+      "smartLockId": "LK-EV-148",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-149",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 166.65",
+      "batteryLevel": 53,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-149",
+      "smartLockId": "LK-EV-149",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-355",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 694.64",
+      "batteryLevel": 40,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-355",
+      "smartLockId": "LK-EB-355",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-150",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 842.65",
+      "batteryLevel": 41,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-150",
+      "smartLockId": "LK-EV-150",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-151",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 307.49",
+      "batteryLevel": 49,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-151",
+      "smartLockId": "LK-EV-151",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-356",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 994.63",
+      "batteryLevel": 84,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-356",
+      "smartLockId": "LK-EB-356",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-152",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 808.53",
+      "batteryLevel": 51,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-152",
+      "smartLockId": "LK-EV-152",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-357",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 168.94",
+      "batteryLevel": 90,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-357",
+      "smartLockId": "LK-EB-357",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-153",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 143.61",
+      "batteryLevel": 86,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-153",
+      "smartLockId": "LK-EV-153",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-154",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 980.82",
+      "batteryLevel": 55,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-154",
+      "smartLockId": "LK-EV-154",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-358",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 783.27",
+      "batteryLevel": 42,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-358",
+      "smartLockId": "LK-EB-358",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-155",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 942.89",
+      "batteryLevel": 67,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-155",
+      "smartLockId": "LK-EV-155",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-359",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 325.66",
+      "batteryLevel": 76,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-359",
+      "smartLockId": "LK-EB-359",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-156",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 406.75",
+      "batteryLevel": 47,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-156",
+      "smartLockId": "LK-EV-156",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-157",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 765.11",
+      "batteryLevel": 88,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-157",
+      "smartLockId": "LK-EV-157",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-158",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 819.37",
+      "batteryLevel": 44,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-158",
+      "smartLockId": "LK-EV-158",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-159",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 242.44",
+      "batteryLevel": 65,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-159",
+      "smartLockId": "LK-EV-159",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-160",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 273.26",
+      "batteryLevel": 91,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-160",
+      "smartLockId": "LK-EV-160",
+      "hubId": "H04",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-115",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 787.34",
+      "batteryLevel": 52,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-115",
+      "smartLockId": "LK-EB-115",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-090",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 167.71",
+      "batteryLevel": 61,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-090",
+      "smartLockId": "LK-EV-090",
+      "hubId": "H05",
+      "status": "NEEDS_INSPECTION"
+    },
+    {
+      "vehicleId": "EV-161",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 150.84",
+      "batteryLevel": 37,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-161",
+      "smartLockId": "LK-EV-161",
+      "hubId": "H05",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-360",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 509.80",
+      "batteryLevel": 57,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-360",
+      "smartLockId": "LK-EB-360",
+      "hubId": "H05",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-162",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 692.56",
+      "batteryLevel": 70,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-162",
+      "smartLockId": "LK-EV-162",
+      "hubId": "H05",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-361",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 272.11",
+      "batteryLevel": 80,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-361",
+      "smartLockId": "LK-EB-361",
+      "hubId": "H05",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-362",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 580.34",
+      "batteryLevel": 8,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-362",
+      "smartLockId": "LK-EB-362",
+      "hubId": "H05",
+      "status": "NEEDS_CHARGING"
+    },
+    {
+      "vehicleId": "EV-163",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 977.29",
+      "batteryLevel": 76,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-163",
+      "smartLockId": "LK-EV-163",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-164",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 503.68",
+      "batteryLevel": 53,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-164",
+      "smartLockId": "LK-EV-164",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-165",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 545.39",
+      "batteryLevel": 61,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-165",
+      "smartLockId": "LK-EV-165",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-166",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 763.15",
+      "batteryLevel": 54,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-166",
+      "smartLockId": "LK-EV-166",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-167",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 177.51",
+      "batteryLevel": 83,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-167",
+      "smartLockId": "LK-EV-167",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-168",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 956.38",
+      "batteryLevel": 82,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-168",
+      "smartLockId": "LK-EV-168",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-169",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 196.66",
+      "batteryLevel": 65,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-169",
+      "smartLockId": "LK-EV-169",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-170",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 493.41",
+      "batteryLevel": 37,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-170",
+      "smartLockId": "LK-EV-170",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-363",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 494.81",
+      "batteryLevel": 83,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-363",
+      "smartLockId": "LK-EB-363",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-364",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 319.92",
+      "batteryLevel": 58,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-364",
+      "smartLockId": "LK-EB-364",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-365",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 106.86",
+      "batteryLevel": 73,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-365",
+      "smartLockId": "LK-EB-365",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-171",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 554.12",
+      "batteryLevel": 80,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-171",
+      "smartLockId": "LK-EV-171",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-366",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 674.74",
+      "batteryLevel": 44,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-366",
+      "smartLockId": "LK-EB-366",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-367",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 237.82",
+      "batteryLevel": 76,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-367",
+      "smartLockId": "LK-EB-367",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-172",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 641.51",
+      "batteryLevel": 66,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-172",
+      "smartLockId": "LK-EV-172",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-368",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 597.39",
+      "batteryLevel": 39,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-368",
+      "smartLockId": "LK-EB-368",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-173",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 813.84",
+      "batteryLevel": 48,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-173",
+      "smartLockId": "LK-EV-173",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-174",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 898.26",
+      "batteryLevel": 78,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-174",
+      "smartLockId": "LK-EV-174",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-369",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 101.91",
+      "batteryLevel": 50,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-369",
+      "smartLockId": "LK-EB-369",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-370",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 958.68",
+      "batteryLevel": 67,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-370",
+      "smartLockId": "LK-EB-370",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-175",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 250.57",
+      "batteryLevel": 65,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-175",
+      "smartLockId": "LK-EV-175",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-176",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 274.69",
+      "batteryLevel": 70,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-176",
+      "smartLockId": "LK-EV-176",
+      "hubId": "H05",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-177",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 242.17",
+      "batteryLevel": 33,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-177",
+      "smartLockId": "LK-EV-177",
+      "hubId": "H06",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-371",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 660.42",
+      "batteryLevel": 61,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-371",
+      "smartLockId": "LK-EB-371",
+      "hubId": "H06",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-372",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 352.82",
+      "batteryLevel": 75,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-372",
+      "smartLockId": "LK-EB-372",
+      "hubId": "H06",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-373",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 692.32",
+      "batteryLevel": 43,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-373",
+      "smartLockId": "LK-EB-373",
+      "hubId": "H06",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-374",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 408.91",
+      "batteryLevel": 78,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-374",
+      "smartLockId": "LK-EB-374",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-375",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 443.92",
+      "batteryLevel": 71,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-375",
+      "smartLockId": "LK-EB-375",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-376",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 116.96",
+      "batteryLevel": 33,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-376",
+      "smartLockId": "LK-EB-376",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-377",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 253.95",
+      "batteryLevel": 59,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-377",
+      "smartLockId": "LK-EB-377",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-378",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 559.85",
+      "batteryLevel": 35,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-378",
+      "smartLockId": "LK-EB-378",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-178",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 625.46",
+      "batteryLevel": 82,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-178",
+      "smartLockId": "LK-EV-178",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-179",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 387.76",
+      "batteryLevel": 98,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-179",
+      "smartLockId": "LK-EV-179",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-379",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 270.74",
+      "batteryLevel": 51,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-379",
+      "smartLockId": "LK-EB-379",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-180",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 667.19",
+      "batteryLevel": 58,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-180",
+      "smartLockId": "LK-EV-180",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-181",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 698.97",
+      "batteryLevel": 65,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-181",
+      "smartLockId": "LK-EV-181",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-380",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 175.71",
+      "batteryLevel": 64,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-380",
+      "smartLockId": "LK-EB-380",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-381",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 305.86",
+      "batteryLevel": 83,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-381",
+      "smartLockId": "LK-EB-381",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-382",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 863.28",
+      "batteryLevel": 82,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-382",
+      "smartLockId": "LK-EB-382",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-182",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 792.56",
+      "batteryLevel": 87,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-182",
+      "smartLockId": "LK-EV-182",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-183",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 169.22",
+      "batteryLevel": 38,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-183",
+      "smartLockId": "LK-EV-183",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-383",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 741.97",
+      "batteryLevel": 39,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-383",
+      "smartLockId": "LK-EB-383",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-384",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 996.99",
+      "batteryLevel": 63,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-384",
+      "smartLockId": "LK-EB-384",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-385",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 690.36",
+      "batteryLevel": 80,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-385",
+      "smartLockId": "LK-EB-385",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-386",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 781.75",
+      "batteryLevel": 49,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-386",
+      "smartLockId": "LK-EB-386",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-387",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 541.49",
+      "batteryLevel": 61,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-387",
+      "smartLockId": "LK-EB-387",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-184",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 770.49",
+      "batteryLevel": 82,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-184",
+      "smartLockId": "LK-EV-184",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-388",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 771.16",
+      "batteryLevel": 38,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-388",
+      "smartLockId": "LK-EB-388",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-185",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 233.69",
+      "batteryLevel": 89,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-185",
+      "smartLockId": "LK-EV-185",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-186",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 456.83",
+      "batteryLevel": 70,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-186",
+      "smartLockId": "LK-EV-186",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-187",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 734.45",
+      "batteryLevel": 41,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-187",
+      "smartLockId": "LK-EV-187",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-389",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 355.12",
+      "batteryLevel": 79,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-389",
+      "smartLockId": "LK-EB-389",
+      "hubId": "H06",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-390",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 786.25",
+      "batteryLevel": 31,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-390",
+      "smartLockId": "LK-EB-390",
+      "hubId": "H07",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-188",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 374.30",
+      "batteryLevel": 69,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-188",
+      "smartLockId": "LK-EV-188",
+      "hubId": "H07",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-391",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 254.79",
+      "batteryLevel": 11,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-391",
+      "smartLockId": "LK-EB-391",
+      "hubId": "H07",
+      "status": "NEEDS_CHARGING"
+    },
+    {
+      "vehicleId": "EV-189",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 308.32",
+      "batteryLevel": 59,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-189",
+      "smartLockId": "LK-EV-189",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-190",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 412.11",
+      "batteryLevel": 36,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-190",
+      "smartLockId": "LK-EV-190",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-191",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 371.36",
+      "batteryLevel": 67,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-191",
+      "smartLockId": "LK-EV-191",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-392",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 130.62",
+      "batteryLevel": 57,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-392",
+      "smartLockId": "LK-EB-392",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-192",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 103.58",
+      "batteryLevel": 35,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-192",
+      "smartLockId": "LK-EV-192",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-393",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 281.48",
+      "batteryLevel": 37,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-393",
+      "smartLockId": "LK-EB-393",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-193",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 369.31",
+      "batteryLevel": 62,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-193",
+      "smartLockId": "LK-EV-193",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-194",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 442.91",
+      "batteryLevel": 36,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-194",
+      "smartLockId": "LK-EV-194",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-195",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 481.15",
+      "batteryLevel": 85,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-195",
+      "smartLockId": "LK-EV-195",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-196",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 135.90",
+      "batteryLevel": 59,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-196",
+      "smartLockId": "LK-EV-196",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-197",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 187.65",
+      "batteryLevel": 85,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-197",
+      "smartLockId": "LK-EV-197",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-198",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 274.75",
+      "batteryLevel": 54,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-198",
+      "smartLockId": "LK-EV-198",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-199",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 745.16",
+      "batteryLevel": 33,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-199",
+      "smartLockId": "LK-EV-199",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-200",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 546.33",
+      "batteryLevel": 84,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-200",
+      "smartLockId": "LK-EV-200",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-394",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 616.33",
+      "batteryLevel": 45,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-394",
+      "smartLockId": "LK-EB-394",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-201",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 798.57",
+      "batteryLevel": 61,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-201",
+      "smartLockId": "LK-EV-201",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-202",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 467.71",
+      "batteryLevel": 67,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-202",
+      "smartLockId": "LK-EV-202",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-395",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 585.71",
+      "batteryLevel": 72,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-395",
+      "smartLockId": "LK-EB-395",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-396",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 339.49",
+      "batteryLevel": 59,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-396",
+      "smartLockId": "LK-EB-396",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-397",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 287.64",
+      "batteryLevel": 89,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-397",
+      "smartLockId": "LK-EB-397",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-398",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 456.28",
+      "batteryLevel": 85,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-398",
+      "smartLockId": "LK-EB-398",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-203",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 869.44",
+      "batteryLevel": 55,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-203",
+      "smartLockId": "LK-EV-203",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-399",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 431.18",
+      "batteryLevel": 88,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-399",
+      "smartLockId": "LK-EB-399",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-400",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 531.26",
+      "batteryLevel": 62,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-400",
+      "smartLockId": "LK-EB-400",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-204",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 940.54",
+      "batteryLevel": 65,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-204",
+      "smartLockId": "LK-EV-204",
+      "hubId": "H07",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-018",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 130.68",
+      "batteryLevel": 46,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-018",
+      "smartLockId": "LK-EV-018",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "XE-014",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 236.24",
+      "batteryLevel": 66,
+      "maxRangeKm": 45,
+      "qrCode": "QR-XE-014",
+      "smartLockId": "LK-XE-014",
+      "hubId": "H08",
+      "status": "NEEDS_INSPECTION"
+    },
+    {
+      "vehicleId": "EB-401",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 713.16",
+      "batteryLevel": 41,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-401",
+      "smartLockId": "LK-EB-401",
+      "hubId": "H08",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-402",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 929.89",
+      "batteryLevel": 58,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-402",
+      "smartLockId": "LK-EB-402",
+      "hubId": "H08",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-205",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 404.83",
+      "batteryLevel": 77,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-205",
+      "smartLockId": "LK-EV-205",
+      "hubId": "H08",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-206",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 701.91",
+      "batteryLevel": 28,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-206",
+      "smartLockId": "LK-EV-206",
+      "hubId": "H08",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-207",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 349.66",
+      "batteryLevel": 82,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-207",
+      "smartLockId": "LK-EV-207",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-403",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 220.51",
+      "batteryLevel": 73,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-403",
+      "smartLockId": "LK-EB-403",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-208",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 782.80",
+      "batteryLevel": 94,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-208",
+      "smartLockId": "LK-EV-208",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-209",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 819.53",
+      "batteryLevel": 72,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-209",
+      "smartLockId": "LK-EV-209",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-210",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 656.42",
+      "batteryLevel": 88,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-210",
+      "smartLockId": "LK-EV-210",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-211",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 484.64",
+      "batteryLevel": 86,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-211",
+      "smartLockId": "LK-EV-211",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-212",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 229.62",
+      "batteryLevel": 77,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-212",
+      "smartLockId": "LK-EV-212",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-213",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 707.21",
+      "batteryLevel": 81,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-213",
+      "smartLockId": "LK-EV-213",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-404",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 198.68",
+      "batteryLevel": 84,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-404",
+      "smartLockId": "LK-EB-404",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-405",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 115.43",
+      "batteryLevel": 82,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-405",
+      "smartLockId": "LK-EB-405",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-214",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 843.50",
+      "batteryLevel": 93,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-214",
+      "smartLockId": "LK-EV-214",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-406",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 735.77",
+      "batteryLevel": 58,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-406",
+      "smartLockId": "LK-EB-406",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-215",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 844.97",
+      "batteryLevel": 80,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-215",
+      "smartLockId": "LK-EV-215",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-407",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 968.55",
+      "batteryLevel": 36,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-407",
+      "smartLockId": "LK-EB-407",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-216",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 377.69",
+      "batteryLevel": 39,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-216",
+      "smartLockId": "LK-EV-216",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-408",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 521.50",
+      "batteryLevel": 52,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-408",
+      "smartLockId": "LK-EB-408",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-217",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 652.69",
+      "batteryLevel": 66,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-217",
+      "smartLockId": "LK-EV-217",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-409",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 182.89",
+      "batteryLevel": 59,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-409",
+      "smartLockId": "LK-EB-409",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-218",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 608.74",
+      "batteryLevel": 87,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-218",
+      "smartLockId": "LK-EV-218",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-410",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 157.84",
+      "batteryLevel": 52,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-410",
+      "smartLockId": "LK-EB-410",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-411",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 727.47",
+      "batteryLevel": 51,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-411",
+      "smartLockId": "LK-EB-411",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-219",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 773.86",
+      "batteryLevel": 56,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-219",
+      "smartLockId": "LK-EV-219",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-220",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 200.44",
+      "batteryLevel": 35,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-220",
+      "smartLockId": "LK-EV-220",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-221",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 729.21",
+      "batteryLevel": 53,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-221",
+      "smartLockId": "LK-EV-221",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-222",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 769.25",
+      "batteryLevel": 54,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-222",
+      "smartLockId": "LK-EV-222",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-412",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 157.15",
+      "batteryLevel": 56,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-412",
+      "smartLockId": "LK-EB-412",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-413",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 324.61",
+      "batteryLevel": 34,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-413",
+      "smartLockId": "LK-EB-413",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-414",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 592.33",
+      "batteryLevel": 62,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-414",
+      "smartLockId": "LK-EB-414",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-223",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 523.38",
+      "batteryLevel": 50,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-223",
+      "smartLockId": "LK-EV-223",
+      "hubId": "H08",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-224",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 413.81",
+      "batteryLevel": 27,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-224",
+      "smartLockId": "LK-EV-224",
+      "hubId": "H09",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-415",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 271.10",
+      "batteryLevel": 45,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-415",
+      "smartLockId": "LK-EB-415",
+      "hubId": "H09",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-416",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 416.42",
+      "batteryLevel": 63,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-416",
+      "smartLockId": "LK-EB-416",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-225",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 769.89",
+      "batteryLevel": 98,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-225",
+      "smartLockId": "LK-EV-225",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-226",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 201.90",
+      "batteryLevel": 71,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-226",
+      "smartLockId": "LK-EV-226",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-417",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 567.96",
+      "batteryLevel": 91,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-417",
+      "smartLockId": "LK-EB-417",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-418",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 897.62",
+      "batteryLevel": 73,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-418",
+      "smartLockId": "LK-EB-418",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-227",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 506.54",
+      "batteryLevel": 53,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-227",
+      "smartLockId": "LK-EV-227",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-228",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 748.46",
+      "batteryLevel": 40,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-228",
+      "smartLockId": "LK-EV-228",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-229",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 141.27",
+      "batteryLevel": 59,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-229",
+      "smartLockId": "LK-EV-229",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-419",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 676.49",
+      "batteryLevel": 42,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-419",
+      "smartLockId": "LK-EB-419",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-230",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 662.52",
+      "batteryLevel": 32,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-230",
+      "smartLockId": "LK-EV-230",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-420",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 208.34",
+      "batteryLevel": 48,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-420",
+      "smartLockId": "LK-EB-420",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-231",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 823.48",
+      "batteryLevel": 82,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-231",
+      "smartLockId": "LK-EV-231",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-421",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 386.31",
+      "batteryLevel": 94,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-421",
+      "smartLockId": "LK-EB-421",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-422",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 903.51",
+      "batteryLevel": 87,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-422",
+      "smartLockId": "LK-EB-422",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-423",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 757.50",
+      "batteryLevel": 36,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-423",
+      "smartLockId": "LK-EB-423",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-232",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 767.57",
+      "batteryLevel": 54,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-232",
+      "smartLockId": "LK-EV-232",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-424",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 290.61",
+      "batteryLevel": 67,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-424",
+      "smartLockId": "LK-EB-424",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-425",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 479.67",
+      "batteryLevel": 32,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-425",
+      "smartLockId": "LK-EB-425",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-426",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 309.92",
+      "batteryLevel": 63,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-426",
+      "smartLockId": "LK-EB-426",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-233",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 451.69",
+      "batteryLevel": 49,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-233",
+      "smartLockId": "LK-EV-233",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-427",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 217.13",
+      "batteryLevel": 41,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-427",
+      "smartLockId": "LK-EB-427",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-428",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 286.80",
+      "batteryLevel": 70,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-428",
+      "smartLockId": "LK-EB-428",
+      "hubId": "H09",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-024",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 191.13",
+      "batteryLevel": 82,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-024",
+      "smartLockId": "LK-EB-024",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-031",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 574.63",
+      "batteryLevel": 76,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-031",
+      "smartLockId": "LK-EB-031",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-012B",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 396.28",
+      "batteryLevel": 12,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-012B",
+      "smartLockId": "LK-EV-012B",
+      "hubId": "H10",
+      "status": "NEEDS_CHARGING"
+    },
+    {
+      "vehicleId": "EB-429",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 614.46",
+      "batteryLevel": 77,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-429",
+      "smartLockId": "LK-EB-429",
+      "hubId": "H10",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-234",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 848.39",
+      "batteryLevel": 58,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-234",
+      "smartLockId": "LK-EV-234",
+      "hubId": "H10",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-430",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 734.99",
+      "batteryLevel": 83,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-430",
+      "smartLockId": "LK-EB-430",
+      "hubId": "H10",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-235",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 106.16",
+      "batteryLevel": 62,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-235",
+      "smartLockId": "LK-EV-235",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-236",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 288.34",
+      "batteryLevel": 90,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-236",
+      "smartLockId": "LK-EV-236",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-237",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 628.16",
+      "batteryLevel": 41,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-237",
+      "smartLockId": "LK-EV-237",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-238",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 731.79",
+      "batteryLevel": 80,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-238",
+      "smartLockId": "LK-EV-238",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-431",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 257.67",
+      "batteryLevel": 59,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-431",
+      "smartLockId": "LK-EB-431",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-432",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 850.71",
+      "batteryLevel": 79,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-432",
+      "smartLockId": "LK-EB-432",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-433",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 490.70",
+      "batteryLevel": 40,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-433",
+      "smartLockId": "LK-EB-433",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-434",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 533.13",
+      "batteryLevel": 93,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-434",
+      "smartLockId": "LK-EB-434",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-435",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 988.59",
+      "batteryLevel": 71,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-435",
+      "smartLockId": "LK-EB-435",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-239",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 588.82",
+      "batteryLevel": 43,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-239",
+      "smartLockId": "LK-EV-239",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-240",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 334.13",
+      "batteryLevel": 74,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-240",
+      "smartLockId": "LK-EV-240",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-241",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 699.92",
+      "batteryLevel": 49,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-241",
+      "smartLockId": "LK-EV-241",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-242",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 637.68",
+      "batteryLevel": 83,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-242",
+      "smartLockId": "LK-EV-242",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-243",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 622.14",
+      "batteryLevel": 60,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-243",
+      "smartLockId": "LK-EV-243",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-436",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 796.34",
+      "batteryLevel": 77,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-436",
+      "smartLockId": "LK-EB-436",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-437",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 988.26",
+      "batteryLevel": 59,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-437",
+      "smartLockId": "LK-EB-437",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-438",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 340.39",
+      "batteryLevel": 56,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-438",
+      "smartLockId": "LK-EB-438",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-439",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 448.15",
+      "batteryLevel": 72,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-439",
+      "smartLockId": "LK-EB-439",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-440",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 661.33",
+      "batteryLevel": 69,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-440",
+      "smartLockId": "LK-EB-440",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-244",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 272.13",
+      "batteryLevel": 58,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-244",
+      "smartLockId": "LK-EV-244",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-441",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 422.38",
+      "batteryLevel": 55,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-441",
+      "smartLockId": "LK-EB-441",
+      "hubId": "H10",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-245",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 336.37",
+      "batteryLevel": 53,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-245",
+      "smartLockId": "LK-EV-245",
+      "hubId": "H11",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-442",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 505.97",
+      "batteryLevel": 50,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-442",
+      "smartLockId": "LK-EB-442",
+      "hubId": "H11",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-246",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 556.89",
+      "batteryLevel": 95,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-246",
+      "smartLockId": "LK-EV-246",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-247",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 161.37",
+      "batteryLevel": 50,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-247",
+      "smartLockId": "LK-EV-247",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-248",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 397.56",
+      "batteryLevel": 85,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-248",
+      "smartLockId": "LK-EV-248",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-443",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 547.70",
+      "batteryLevel": 42,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-443",
+      "smartLockId": "LK-EB-443",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-444",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 213.47",
+      "batteryLevel": 81,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-444",
+      "smartLockId": "LK-EB-444",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-445",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 483.25",
+      "batteryLevel": 97,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-445",
+      "smartLockId": "LK-EB-445",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-249",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 471.13",
+      "batteryLevel": 35,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-249",
+      "smartLockId": "LK-EV-249",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-446",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 966.22",
+      "batteryLevel": 74,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-446",
+      "smartLockId": "LK-EB-446",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-250",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 303.22",
+      "batteryLevel": 72,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-250",
+      "smartLockId": "LK-EV-250",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-447",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 204.24",
+      "batteryLevel": 37,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-447",
+      "smartLockId": "LK-EB-447",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-251",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 864.49",
+      "batteryLevel": 65,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-251",
+      "smartLockId": "LK-EV-251",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-448",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 975.92",
+      "batteryLevel": 87,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-448",
+      "smartLockId": "LK-EB-448",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-449",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 395.40",
+      "batteryLevel": 47,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-449",
+      "smartLockId": "LK-EB-449",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-450",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 139.81",
+      "batteryLevel": 53,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-450",
+      "smartLockId": "LK-EB-450",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-451",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 935.74",
+      "batteryLevel": 91,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-451",
+      "smartLockId": "LK-EB-451",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-452",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 678.97",
+      "batteryLevel": 39,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-452",
+      "smartLockId": "LK-EB-452",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-252",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 721.39",
+      "batteryLevel": 38,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-252",
+      "smartLockId": "LK-EV-252",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-253",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 832.56",
+      "batteryLevel": 95,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-253",
+      "smartLockId": "LK-EV-253",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-254",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 946.88",
+      "batteryLevel": 89,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-254",
+      "smartLockId": "LK-EV-254",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-453",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 256.13",
+      "batteryLevel": 69,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-453",
+      "smartLockId": "LK-EB-453",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-454",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 850.78",
+      "batteryLevel": 53,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-454",
+      "smartLockId": "LK-EB-454",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-455",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 838.52",
+      "batteryLevel": 94,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-455",
+      "smartLockId": "LK-EB-455",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-255",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 938.96",
+      "batteryLevel": 55,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-255",
+      "smartLockId": "LK-EV-255",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-256",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 591.27",
+      "batteryLevel": 95,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-256",
+      "smartLockId": "LK-EV-256",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-257",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 529.48",
+      "batteryLevel": 54,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-257",
+      "smartLockId": "LK-EV-257",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-258",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 963.16",
+      "batteryLevel": 38,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-258",
+      "smartLockId": "LK-EV-258",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-259",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 933.42",
+      "batteryLevel": 73,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-259",
+      "smartLockId": "LK-EV-259",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-260",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 149.35",
+      "batteryLevel": 85,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-260",
+      "smartLockId": "LK-EV-260",
+      "hubId": "H11",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-456",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 707.51",
+      "batteryLevel": 81,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-456",
+      "smartLockId": "LK-EB-456",
+      "hubId": "H12",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-261",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 724.52",
+      "batteryLevel": 52,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-261",
+      "smartLockId": "LK-EV-261",
+      "hubId": "H12",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EV-262",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 435.38",
+      "batteryLevel": 51,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-262",
+      "smartLockId": "LK-EV-262",
+      "hubId": "H12",
+      "status": "CHARGING"
+    },
+    {
+      "vehicleId": "EB-457",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 344.57",
+      "batteryLevel": 46,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-457",
+      "smartLockId": "LK-EB-457",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-263",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 504.48",
+      "batteryLevel": 49,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-263",
+      "smartLockId": "LK-EV-263",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-264",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 277.85",
+      "batteryLevel": 73,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-264",
+      "smartLockId": "LK-EV-264",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-265",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 856.15",
+      "batteryLevel": 97,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-265",
+      "smartLockId": "LK-EV-265",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-458",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 203.13",
+      "batteryLevel": 72,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-458",
+      "smartLockId": "LK-EB-458",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-459",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 347.64",
+      "batteryLevel": 73,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-459",
+      "smartLockId": "LK-EB-459",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-460",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 875.37",
+      "batteryLevel": 62,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-460",
+      "smartLockId": "LK-EB-460",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-461",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 116.20",
+      "batteryLevel": 75,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-461",
+      "smartLockId": "LK-EB-461",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-462",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 483.79",
+      "batteryLevel": 75,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-462",
+      "smartLockId": "LK-EB-462",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-463",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 421.73",
+      "batteryLevel": 88,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-463",
+      "smartLockId": "LK-EB-463",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-464",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 105.28",
+      "batteryLevel": 70,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-464",
+      "smartLockId": "LK-EB-464",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-465",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 732.47",
+      "batteryLevel": 74,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-465",
+      "smartLockId": "LK-EB-465",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-466",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 301.66",
+      "batteryLevel": 40,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-466",
+      "smartLockId": "LK-EB-466",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-467",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 516.50",
+      "batteryLevel": 63,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-467",
+      "smartLockId": "LK-EB-467",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-266",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 368.63",
+      "batteryLevel": 85,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-266",
+      "smartLockId": "LK-EV-266",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-468",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 926.46",
+      "batteryLevel": 77,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-468",
+      "smartLockId": "LK-EB-468",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-469",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 762.93",
+      "batteryLevel": 86,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-469",
+      "smartLockId": "LK-EB-469",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-267",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 504.12",
+      "batteryLevel": 46,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-267",
+      "smartLockId": "LK-EV-267",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-470",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 829.41",
+      "batteryLevel": 91,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-470",
+      "smartLockId": "LK-EB-470",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-268",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 570.62",
+      "batteryLevel": 96,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-268",
+      "smartLockId": "LK-EV-268",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-269",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 259.20",
+      "batteryLevel": 84,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-269",
+      "smartLockId": "LK-EV-269",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-270",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 696.21",
+      "batteryLevel": 89,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-270",
+      "smartLockId": "LK-EV-270",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-271",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 721.28",
+      "batteryLevel": 70,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-271",
+      "smartLockId": "LK-EV-271",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EB-471",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 538.56",
+      "batteryLevel": 61,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-471",
+      "smartLockId": "LK-EB-471",
+      "hubId": "H12",
+      "status": "AVAILABLE"
+    },
+    {
+      "vehicleId": "EV-272",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 162.43",
+      "batteryLevel": 80,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-272",
+      "smartLockId": "LK-EV-272",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-273",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 115.60",
+      "batteryLevel": 43,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-273",
+      "smartLockId": "LK-EV-273",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-472",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 403.18",
+      "batteryLevel": 73,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-472",
+      "smartLockId": "LK-EB-472",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-473",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 740.51",
+      "batteryLevel": 44,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-473",
+      "smartLockId": "LK-EB-473",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-274",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 200.56",
+      "batteryLevel": 56,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-274",
+      "smartLockId": "LK-EV-274",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-275",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 850.52",
+      "batteryLevel": 77,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-275",
+      "smartLockId": "LK-EV-275",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-276",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 486.33",
+      "batteryLevel": 45,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-276",
+      "smartLockId": "LK-EV-276",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-277",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 501.21",
+      "batteryLevel": 80,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-277",
+      "smartLockId": "LK-EV-277",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-474",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 764.59",
+      "batteryLevel": 37,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-474",
+      "smartLockId": "LK-EB-474",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-278",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 352.78",
+      "batteryLevel": 73,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-278",
+      "smartLockId": "LK-EV-278",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-475",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 390.86",
+      "batteryLevel": 51,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-475",
+      "smartLockId": "LK-EB-475",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-279",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 900.48",
+      "batteryLevel": 31,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-279",
+      "smartLockId": "LK-EV-279",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-476",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 797.12",
+      "batteryLevel": 42,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-476",
+      "smartLockId": "LK-EB-476",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-280",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 425.34",
+      "batteryLevel": 70,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-280",
+      "smartLockId": "LK-EV-280",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-281",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 754.79",
+      "batteryLevel": 87,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-281",
+      "smartLockId": "LK-EV-281",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-282",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 552.64",
+      "batteryLevel": 56,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-282",
+      "smartLockId": "LK-EV-282",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-283",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 954.53",
+      "batteryLevel": 65,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-283",
+      "smartLockId": "LK-EV-283",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-284",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 854.72",
+      "batteryLevel": 58,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-284",
+      "smartLockId": "LK-EV-284",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-285",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 450.60",
+      "batteryLevel": 86,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-285",
+      "smartLockId": "LK-EV-285",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-286",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 949.67",
+      "batteryLevel": 74,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-286",
+      "smartLockId": "LK-EV-286",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-287",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 505.42",
+      "batteryLevel": 71,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-287",
+      "smartLockId": "LK-EV-287",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-477",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 857.46",
+      "batteryLevel": 78,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-477",
+      "smartLockId": "LK-EB-477",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-478",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 497.78",
+      "batteryLevel": 76,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-478",
+      "smartLockId": "LK-EB-478",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-288",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 804.94",
+      "batteryLevel": 34,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-288",
+      "smartLockId": "LK-EV-288",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-479",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 932.56",
+      "batteryLevel": 70,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-479",
+      "smartLockId": "LK-EB-479",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-289",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 250.79",
+      "batteryLevel": 88,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-289",
+      "smartLockId": "LK-EV-289",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-290",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 614.29",
+      "batteryLevel": 42,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-290",
+      "smartLockId": "LK-EV-290",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-291",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 166.85",
+      "batteryLevel": 75,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-291",
+      "smartLockId": "LK-EV-291",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-292",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 450.21",
+      "batteryLevel": 81,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-292",
+      "smartLockId": "LK-EV-292",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-293",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 273.13",
+      "batteryLevel": 50,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-293",
+      "smartLockId": "LK-EV-293",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-480",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 657.87",
+      "batteryLevel": 35,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-480",
+      "smartLockId": "LK-EB-480",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-294",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 692.50",
+      "batteryLevel": 80,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-294",
+      "smartLockId": "LK-EV-294",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-295",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 548.28",
+      "batteryLevel": 50,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-295",
+      "smartLockId": "LK-EV-295",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-481",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 529.41",
+      "batteryLevel": 75,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-481",
+      "smartLockId": "LK-EB-481",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-296",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 668.64",
+      "batteryLevel": 41,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-296",
+      "smartLockId": "LK-EV-296",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-297",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 513.22",
+      "batteryLevel": 89,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-297",
+      "smartLockId": "LK-EV-297",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-482",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 562.58",
+      "batteryLevel": 52,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-482",
+      "smartLockId": "LK-EB-482",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-483",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 904.72",
+      "batteryLevel": 42,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-483",
+      "smartLockId": "LK-EB-483",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-298",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 715.51",
+      "batteryLevel": 42,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-298",
+      "smartLockId": "LK-EV-298",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-484",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 982.70",
+      "batteryLevel": 75,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-484",
+      "smartLockId": "LK-EB-484",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-485",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 727.79",
+      "batteryLevel": 68,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-485",
+      "smartLockId": "LK-EB-485",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-486",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 215.29",
+      "batteryLevel": 80,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-486",
+      "smartLockId": "LK-EB-486",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-299",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 178.99",
+      "batteryLevel": 55,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-299",
+      "smartLockId": "LK-EV-299",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-487",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 969.24",
+      "batteryLevel": 69,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-487",
+      "smartLockId": "LK-EB-487",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-488",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 728.87",
+      "batteryLevel": 83,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-488",
+      "smartLockId": "LK-EB-488",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-300",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 978.53",
+      "batteryLevel": 63,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-300",
+      "smartLockId": "LK-EV-300",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-301",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 859.77",
+      "batteryLevel": 47,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-301",
+      "smartLockId": "LK-EV-301",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-489",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 926.81",
+      "batteryLevel": 38,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-489",
+      "smartLockId": "LK-EB-489",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-490",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 431.89",
+      "batteryLevel": 81,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-490",
+      "smartLockId": "LK-EB-490",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-302",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 529.23",
+      "batteryLevel": 84,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-302",
+      "smartLockId": "LK-EV-302",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-491",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 663.73",
+      "batteryLevel": 84,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-491",
+      "smartLockId": "LK-EB-491",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-303",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 882.77",
+      "batteryLevel": 40,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-303",
+      "smartLockId": "LK-EV-303",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-492",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 119.83",
+      "batteryLevel": 37,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-492",
+      "smartLockId": "LK-EB-492",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-493",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 613.77",
+      "batteryLevel": 52,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-493",
+      "smartLockId": "LK-EB-493",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-304",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 262.81",
+      "batteryLevel": 45,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-304",
+      "smartLockId": "LK-EV-304",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-305",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 526.18",
+      "batteryLevel": 81,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-305",
+      "smartLockId": "LK-EV-305",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EB-494",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 762.26",
+      "batteryLevel": 67,
+      "maxRangeKm": 45,
+      "qrCode": "QR-EB-494",
+      "smartLockId": "LK-EB-494",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-306",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 262.39",
+      "batteryLevel": 41,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-306",
+      "smartLockId": "LK-EV-306",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-307",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 485.98",
+      "batteryLevel": 41,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-307",
+      "smartLockId": "LK-EV-307",
+      "hubId": null,
+      "status": "IN_USE"
+    },
+    {
+      "vehicleId": "EV-308",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 364.31",
+      "batteryLevel": 57,
+      "maxRangeKm": 70,
+      "qrCode": "QR-EV-308",
+      "smartLockId": "LK-EV-308",
+      "hubId": null,
+      "status": "IN_USE"
+    }
+  ],
+  "operators": [
+    {
+      "userId": "U-OP-001",
+      "username": "admin",
+      "password": "admin123",
+      "fullName": "Quản trị vận hành",
+      "email": "admin@ehub.vn",
+      "operatorCode": "VH-001",
+      "shiftSchedule": "Ca hành chính 07:00–17:00",
+      "assignedZone": "Khu đô thị ĐHQG-HCM"
+    },
+    {
+      "userId": "U-OP-002",
+      "username": "operator2",
+      "password": "admin123",
+      "fullName": "Trần Thu Hà",
+      "email": "ha.tran@ehub.vn",
+      "operatorCode": "VH-002",
+      "shiftSchedule": "Ca chiều 13:00–22:00",
+      "assignedZone": "Khu đô thị ĐHQG-HCM"
+    }
+  ],
+  "students": [
+    {
+      "userId": "U-SV-001",
+      "username": "minh.nguyen",
+      "password": "123456",
+      "fullName": "Nguyễn Minh",
+      "email": "minh.nguyen@vnuhcm.edu.vn",
+      "studentCode": "2452001",
+      "university": "ĐH Bách khoa"
+    },
+    {
+      "userId": "U-SV-002",
+      "username": "an.le",
+      "password": "123456",
+      "fullName": "Lê An",
+      "email": "an.le@vnuhcm.edu.vn",
+      "studentCode": "2452002",
+      "university": "ĐH Khoa học Tự nhiên"
+    },
+    {
+      "userId": "U-SV-003",
+      "username": "bao.tran",
+      "password": "123456",
+      "fullName": "Trần Bảo",
+      "email": "bao.tran@vnuhcm.edu.vn",
+      "studentCode": "2452003",
+      "university": "ĐH Quốc tế"
+    },
+    {
+      "userId": "U-SV-004",
+      "username": "chi.pham",
+      "password": "123456",
+      "fullName": "Phạm Chi",
+      "email": "chi.pham@vnuhcm.edu.vn",
+      "studentCode": "2452004",
+      "university": "ĐH Kinh tế – Luật"
+    },
+    {
+      "userId": "U-BG-001",
+      "username": "sv001",
+      "fullName": "Sinh viên 001",
+      "email": "sv001@vnuhcm.edu.vn",
+      "studentCode": "2450001",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-002",
+      "username": "sv002",
+      "fullName": "Sinh viên 002",
+      "email": "sv002@vnuhcm.edu.vn",
+      "studentCode": "2450002",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-003",
+      "username": "sv003",
+      "fullName": "Sinh viên 003",
+      "email": "sv003@vnuhcm.edu.vn",
+      "studentCode": "2450003",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-004",
+      "username": "sv004",
+      "fullName": "Sinh viên 004",
+      "email": "sv004@vnuhcm.edu.vn",
+      "studentCode": "2450004",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-005",
+      "username": "sv005",
+      "fullName": "Sinh viên 005",
+      "email": "sv005@vnuhcm.edu.vn",
+      "studentCode": "2450005",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-006",
+      "username": "sv006",
+      "fullName": "Sinh viên 006",
+      "email": "sv006@vnuhcm.edu.vn",
+      "studentCode": "2450006",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-007",
+      "username": "sv007",
+      "fullName": "Sinh viên 007",
+      "email": "sv007@vnuhcm.edu.vn",
+      "studentCode": "2450007",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-008",
+      "username": "sv008",
+      "fullName": "Sinh viên 008",
+      "email": "sv008@vnuhcm.edu.vn",
+      "studentCode": "2450008",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-009",
+      "username": "sv009",
+      "fullName": "Sinh viên 009",
+      "email": "sv009@vnuhcm.edu.vn",
+      "studentCode": "2450009",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-010",
+      "username": "sv010",
+      "fullName": "Sinh viên 010",
+      "email": "sv010@vnuhcm.edu.vn",
+      "studentCode": "2450010",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-011",
+      "username": "sv011",
+      "fullName": "Sinh viên 011",
+      "email": "sv011@vnuhcm.edu.vn",
+      "studentCode": "2450011",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-012",
+      "username": "sv012",
+      "fullName": "Sinh viên 012",
+      "email": "sv012@vnuhcm.edu.vn",
+      "studentCode": "2450012",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-013",
+      "username": "sv013",
+      "fullName": "Sinh viên 013",
+      "email": "sv013@vnuhcm.edu.vn",
+      "studentCode": "2450013",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-014",
+      "username": "sv014",
+      "fullName": "Sinh viên 014",
+      "email": "sv014@vnuhcm.edu.vn",
+      "studentCode": "2450014",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-015",
+      "username": "sv015",
+      "fullName": "Sinh viên 015",
+      "email": "sv015@vnuhcm.edu.vn",
+      "studentCode": "2450015",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-016",
+      "username": "sv016",
+      "fullName": "Sinh viên 016",
+      "email": "sv016@vnuhcm.edu.vn",
+      "studentCode": "2450016",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-017",
+      "username": "sv017",
+      "fullName": "Sinh viên 017",
+      "email": "sv017@vnuhcm.edu.vn",
+      "studentCode": "2450017",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-018",
+      "username": "sv018",
+      "fullName": "Sinh viên 018",
+      "email": "sv018@vnuhcm.edu.vn",
+      "studentCode": "2450018",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-019",
+      "username": "sv019",
+      "fullName": "Sinh viên 019",
+      "email": "sv019@vnuhcm.edu.vn",
+      "studentCode": "2450019",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-020",
+      "username": "sv020",
+      "fullName": "Sinh viên 020",
+      "email": "sv020@vnuhcm.edu.vn",
+      "studentCode": "2450020",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-021",
+      "username": "sv021",
+      "fullName": "Sinh viên 021",
+      "email": "sv021@vnuhcm.edu.vn",
+      "studentCode": "2450021",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-022",
+      "username": "sv022",
+      "fullName": "Sinh viên 022",
+      "email": "sv022@vnuhcm.edu.vn",
+      "studentCode": "2450022",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-023",
+      "username": "sv023",
+      "fullName": "Sinh viên 023",
+      "email": "sv023@vnuhcm.edu.vn",
+      "studentCode": "2450023",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-024",
+      "username": "sv024",
+      "fullName": "Sinh viên 024",
+      "email": "sv024@vnuhcm.edu.vn",
+      "studentCode": "2450024",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-025",
+      "username": "sv025",
+      "fullName": "Sinh viên 025",
+      "email": "sv025@vnuhcm.edu.vn",
+      "studentCode": "2450025",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-026",
+      "username": "sv026",
+      "fullName": "Sinh viên 026",
+      "email": "sv026@vnuhcm.edu.vn",
+      "studentCode": "2450026",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-027",
+      "username": "sv027",
+      "fullName": "Sinh viên 027",
+      "email": "sv027@vnuhcm.edu.vn",
+      "studentCode": "2450027",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-028",
+      "username": "sv028",
+      "fullName": "Sinh viên 028",
+      "email": "sv028@vnuhcm.edu.vn",
+      "studentCode": "2450028",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-029",
+      "username": "sv029",
+      "fullName": "Sinh viên 029",
+      "email": "sv029@vnuhcm.edu.vn",
+      "studentCode": "2450029",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-030",
+      "username": "sv030",
+      "fullName": "Sinh viên 030",
+      "email": "sv030@vnuhcm.edu.vn",
+      "studentCode": "2450030",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-031",
+      "username": "sv031",
+      "fullName": "Sinh viên 031",
+      "email": "sv031@vnuhcm.edu.vn",
+      "studentCode": "2450031",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-032",
+      "username": "sv032",
+      "fullName": "Sinh viên 032",
+      "email": "sv032@vnuhcm.edu.vn",
+      "studentCode": "2450032",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-033",
+      "username": "sv033",
+      "fullName": "Sinh viên 033",
+      "email": "sv033@vnuhcm.edu.vn",
+      "studentCode": "2450033",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-034",
+      "username": "sv034",
+      "fullName": "Sinh viên 034",
+      "email": "sv034@vnuhcm.edu.vn",
+      "studentCode": "2450034",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-035",
+      "username": "sv035",
+      "fullName": "Sinh viên 035",
+      "email": "sv035@vnuhcm.edu.vn",
+      "studentCode": "2450035",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-036",
+      "username": "sv036",
+      "fullName": "Sinh viên 036",
+      "email": "sv036@vnuhcm.edu.vn",
+      "studentCode": "2450036",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-037",
+      "username": "sv037",
+      "fullName": "Sinh viên 037",
+      "email": "sv037@vnuhcm.edu.vn",
+      "studentCode": "2450037",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-038",
+      "username": "sv038",
+      "fullName": "Sinh viên 038",
+      "email": "sv038@vnuhcm.edu.vn",
+      "studentCode": "2450038",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-039",
+      "username": "sv039",
+      "fullName": "Sinh viên 039",
+      "email": "sv039@vnuhcm.edu.vn",
+      "studentCode": "2450039",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-040",
+      "username": "sv040",
+      "fullName": "Sinh viên 040",
+      "email": "sv040@vnuhcm.edu.vn",
+      "studentCode": "2450040",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-041",
+      "username": "sv041",
+      "fullName": "Sinh viên 041",
+      "email": "sv041@vnuhcm.edu.vn",
+      "studentCode": "2450041",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-042",
+      "username": "sv042",
+      "fullName": "Sinh viên 042",
+      "email": "sv042@vnuhcm.edu.vn",
+      "studentCode": "2450042",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-043",
+      "username": "sv043",
+      "fullName": "Sinh viên 043",
+      "email": "sv043@vnuhcm.edu.vn",
+      "studentCode": "2450043",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-044",
+      "username": "sv044",
+      "fullName": "Sinh viên 044",
+      "email": "sv044@vnuhcm.edu.vn",
+      "studentCode": "2450044",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-045",
+      "username": "sv045",
+      "fullName": "Sinh viên 045",
+      "email": "sv045@vnuhcm.edu.vn",
+      "studentCode": "2450045",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-046",
+      "username": "sv046",
+      "fullName": "Sinh viên 046",
+      "email": "sv046@vnuhcm.edu.vn",
+      "studentCode": "2450046",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-047",
+      "username": "sv047",
+      "fullName": "Sinh viên 047",
+      "email": "sv047@vnuhcm.edu.vn",
+      "studentCode": "2450047",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-048",
+      "username": "sv048",
+      "fullName": "Sinh viên 048",
+      "email": "sv048@vnuhcm.edu.vn",
+      "studentCode": "2450048",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-049",
+      "username": "sv049",
+      "fullName": "Sinh viên 049",
+      "email": "sv049@vnuhcm.edu.vn",
+      "studentCode": "2450049",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-050",
+      "username": "sv050",
+      "fullName": "Sinh viên 050",
+      "email": "sv050@vnuhcm.edu.vn",
+      "studentCode": "2450050",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-051",
+      "username": "sv051",
+      "fullName": "Sinh viên 051",
+      "email": "sv051@vnuhcm.edu.vn",
+      "studentCode": "2450051",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-052",
+      "username": "sv052",
+      "fullName": "Sinh viên 052",
+      "email": "sv052@vnuhcm.edu.vn",
+      "studentCode": "2450052",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-053",
+      "username": "sv053",
+      "fullName": "Sinh viên 053",
+      "email": "sv053@vnuhcm.edu.vn",
+      "studentCode": "2450053",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-054",
+      "username": "sv054",
+      "fullName": "Sinh viên 054",
+      "email": "sv054@vnuhcm.edu.vn",
+      "studentCode": "2450054",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-055",
+      "username": "sv055",
+      "fullName": "Sinh viên 055",
+      "email": "sv055@vnuhcm.edu.vn",
+      "studentCode": "2450055",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-056",
+      "username": "sv056",
+      "fullName": "Sinh viên 056",
+      "email": "sv056@vnuhcm.edu.vn",
+      "studentCode": "2450056",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-057",
+      "username": "sv057",
+      "fullName": "Sinh viên 057",
+      "email": "sv057@vnuhcm.edu.vn",
+      "studentCode": "2450057",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-058",
+      "username": "sv058",
+      "fullName": "Sinh viên 058",
+      "email": "sv058@vnuhcm.edu.vn",
+      "studentCode": "2450058",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-059",
+      "username": "sv059",
+      "fullName": "Sinh viên 059",
+      "email": "sv059@vnuhcm.edu.vn",
+      "studentCode": "2450059",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-BG-060",
+      "username": "sv060",
+      "fullName": "Sinh viên 060",
+      "email": "sv060@vnuhcm.edu.vn",
+      "studentCode": "2450060",
+      "university": "ĐHQG-HCM",
+      "password": "123456"
+    },
+    {
+      "userId": "U-TS-001",
+      "username": "tester01",
+      "password": "123456",
+      "fullName": "Tester 01",
+      "email": "tester01@vnuhcm.edu.vn",
+      "studentCode": "2459901",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-002",
+      "username": "tester02",
+      "password": "123456",
+      "fullName": "Tester 02",
+      "email": "tester02@vnuhcm.edu.vn",
+      "studentCode": "2459902",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-003",
+      "username": "tester03",
+      "password": "123456",
+      "fullName": "Tester 03",
+      "email": "tester03@vnuhcm.edu.vn",
+      "studentCode": "2459903",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-004",
+      "username": "tester04",
+      "password": "123456",
+      "fullName": "Tester 04",
+      "email": "tester04@vnuhcm.edu.vn",
+      "studentCode": "2459904",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-005",
+      "username": "tester05",
+      "password": "123456",
+      "fullName": "Tester 05",
+      "email": "tester05@vnuhcm.edu.vn",
+      "studentCode": "2459905",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-006",
+      "username": "tester06",
+      "password": "123456",
+      "fullName": "Tester 06",
+      "email": "tester06@vnuhcm.edu.vn",
+      "studentCode": "2459906",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-007",
+      "username": "tester07",
+      "password": "123456",
+      "fullName": "Tester 07",
+      "email": "tester07@vnuhcm.edu.vn",
+      "studentCode": "2459907",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-008",
+      "username": "tester08",
+      "password": "123456",
+      "fullName": "Tester 08",
+      "email": "tester08@vnuhcm.edu.vn",
+      "studentCode": "2459908",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-009",
+      "username": "tester09",
+      "password": "123456",
+      "fullName": "Tester 09",
+      "email": "tester09@vnuhcm.edu.vn",
+      "studentCode": "2459909",
+      "university": "ĐHQG-HCM"
+    },
+    {
+      "userId": "U-TS-010",
+      "username": "tester10",
+      "password": "123456",
+      "fullName": "Tester 10",
+      "email": "tester10@vnuhcm.edu.vn",
+      "studentCode": "2459910",
+      "university": "ĐHQG-HCM"
+    }
+  ],
+  "privateVehicles": [
+    {
+      "vehicleId": "DK-0420",
+      "ownerId": "U-SV-001",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 123.45",
+      "batteryLevel": 35,
+      "maxRangeKm": 80,
+      "registrationTag": "DK-0420",
+      "modelName": "VinFast Evo200"
+    },
+    {
+      "vehicleId": "DK-0421",
+      "ownerId": "U-SV-002",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 456.78",
+      "batteryLevel": 40,
+      "maxRangeKm": 50,
+      "registrationTag": "DK-0421",
+      "modelName": "Yadea i8"
+    },
+    {
+      "vehicleId": "DK-0412",
+      "ownerId": "U-SV-003",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 412.12",
+      "batteryLevel": 34,
+      "maxRangeKm": 80,
+      "registrationTag": "DK-0412",
+      "modelName": "VinFast Feliz S"
+    },
+    {
+      "vehicleId": "DK-0415",
+      "ownerId": "U-SV-004",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 415.15",
+      "batteryLevel": 41,
+      "maxRangeKm": 80,
+      "registrationTag": "DK-0415",
+      "modelName": "Dat Bike Weaver"
+    },
+    {
+      "vehicleId": "DK-T01",
+      "ownerId": "U-TS-001",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 901.01",
+      "batteryLevel": 34,
+      "maxRangeKm": 80,
+      "registrationTag": "DK-T01",
+      "modelName": "VinFast Evo200"
+    },
+    {
+      "vehicleId": "DK-T02",
+      "ownerId": "U-TS-002",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 902.02",
+      "batteryLevel": 38,
+      "maxRangeKm": 50,
+      "registrationTag": "DK-T02",
+      "modelName": "Yadea i8"
+    },
+    {
+      "vehicleId": "DK-T03",
+      "ownerId": "U-TS-003",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 903.03",
+      "batteryLevel": 42,
+      "maxRangeKm": 80,
+      "registrationTag": "DK-T03",
+      "modelName": "VinFast Evo200"
+    },
+    {
+      "vehicleId": "DK-T04",
+      "ownerId": "U-TS-004",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 904.04",
+      "batteryLevel": 46,
+      "maxRangeKm": 50,
+      "registrationTag": "DK-T04",
+      "modelName": "Yadea i8"
+    },
+    {
+      "vehicleId": "DK-T05",
+      "ownerId": "U-TS-005",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 905.05",
+      "batteryLevel": 50,
+      "maxRangeKm": 80,
+      "registrationTag": "DK-T05",
+      "modelName": "VinFast Evo200"
+    },
+    {
+      "vehicleId": "DK-T06",
+      "ownerId": "U-TS-006",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 906.06",
+      "batteryLevel": 54,
+      "maxRangeKm": 50,
+      "registrationTag": "DK-T06",
+      "modelName": "Yadea i8"
+    },
+    {
+      "vehicleId": "DK-T07",
+      "ownerId": "U-TS-007",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 907.07",
+      "batteryLevel": 58,
+      "maxRangeKm": 80,
+      "registrationTag": "DK-T07",
+      "modelName": "VinFast Evo200"
+    },
+    {
+      "vehicleId": "DK-T08",
+      "ownerId": "U-TS-008",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 908.08",
+      "batteryLevel": 62,
+      "maxRangeKm": 50,
+      "registrationTag": "DK-T08",
+      "modelName": "Yadea i8"
+    },
+    {
+      "vehicleId": "DK-T09",
+      "ownerId": "U-TS-009",
+      "vehicleType": "E_MOTORBIKE",
+      "plateNumber": "59-X3 909.09",
+      "batteryLevel": 66,
+      "maxRangeKm": 80,
+      "registrationTag": "DK-T09",
+      "modelName": "VinFast Evo200"
+    },
+    {
+      "vehicleId": "DK-T10",
+      "ownerId": "U-TS-010",
+      "vehicleType": "E_BIKE",
+      "plateNumber": "59-MĐ 910.10",
+      "batteryLevel": 70,
+      "maxRangeKm": 50,
+      "registrationTag": "DK-T10",
+      "modelName": "Yadea i8"
+    }
+  ],
+  "fieldStaff": [
+    {
+      "staffId": "NV-01",
+      "fullName": "Nguyễn Minh Tuấn",
+      "phone": "0901 234 561",
+      "currentZone": "KTX A – KTX B"
+    },
+    {
+      "staffId": "NV-02",
+      "fullName": "Lê Hoàng Phúc",
+      "phone": "0901 234 562",
+      "currentZone": "Ga Metro – Nhà điều hành"
+    },
+    {
+      "staffId": "NV-03",
+      "fullName": "Trần Quốc Bảo",
+      "phone": "0901 234 563",
+      "currentZone": "Khu các trường"
+    },
+    {
+      "staffId": "NV-04",
+      "fullName": "Võ Thị Lan",
+      "phone": "0901 234 564",
+      "currentZone": "Thư viện – Khu dịch vụ"
+    }
+  ],
+  "chargingRequests": [
+    {
+      "studentId": "U-SV-003",
+      "privateVehicleId": "DK-0412",
+      "hubId": "H01",
+      "slotStartFromShift": 30,
+      "slotMinutes": 60,
+      "createdMinutesAgo": 95
+    },
+    {
+      "studentId": "U-SV-004",
+      "privateVehicleId": "DK-0415",
+      "hubId": "H03",
+      "slotStartFromShift": 60,
+      "slotMinutes": 60,
+      "createdMinutesAgo": 62
+    }
+  ],
+  "backgroundRentals": [
+    {
+      "studentId": "U-BG-001",
+      "vehicleId": "EV-272",
+      "pickupHubId": "H02",
+      "startedMinutesAgo": 27
+    },
+    {
+      "studentId": "U-BG-002",
+      "vehicleId": "EV-273",
+      "pickupHubId": "H03",
+      "startedMinutesAgo": 49
+    },
+    {
+      "studentId": "U-BG-003",
+      "vehicleId": "EB-472",
+      "pickupHubId": "H04",
+      "startedMinutesAgo": 10
+    },
+    {
+      "studentId": "U-BG-004",
+      "vehicleId": "EB-473",
+      "pickupHubId": "H05",
+      "startedMinutesAgo": 9
+    },
+    {
+      "studentId": "U-BG-005",
+      "vehicleId": "EV-274",
+      "pickupHubId": "H06",
+      "startedMinutesAgo": 46
+    },
+    {
+      "studentId": "U-BG-006",
+      "vehicleId": "EV-275",
+      "pickupHubId": "H07",
+      "startedMinutesAgo": 45
+    },
+    {
+      "studentId": "U-BG-007",
+      "vehicleId": "EV-276",
+      "pickupHubId": "H08",
+      "startedMinutesAgo": 49
+    },
+    {
+      "studentId": "U-BG-008",
+      "vehicleId": "EV-277",
+      "pickupHubId": "H09",
+      "startedMinutesAgo": 40
+    },
+    {
+      "studentId": "U-BG-009",
+      "vehicleId": "EB-474",
+      "pickupHubId": "H10",
+      "startedMinutesAgo": 42
+    },
+    {
+      "studentId": "U-BG-010",
+      "vehicleId": "EV-278",
+      "pickupHubId": "H11",
+      "startedMinutesAgo": 42
+    },
+    {
+      "studentId": "U-BG-011",
+      "vehicleId": "EB-475",
+      "pickupHubId": "H12",
+      "startedMinutesAgo": 53
+    },
+    {
+      "studentId": "U-BG-012",
+      "vehicleId": "EV-279",
+      "pickupHubId": "H01",
+      "startedMinutesAgo": 25
+    },
+    {
+      "studentId": "U-BG-013",
+      "vehicleId": "EB-476",
+      "pickupHubId": "H02",
+      "startedMinutesAgo": 48
+    },
+    {
+      "studentId": "U-BG-014",
+      "vehicleId": "EV-280",
+      "pickupHubId": "H03",
+      "startedMinutesAgo": 9
+    },
+    {
+      "studentId": "U-BG-015",
+      "vehicleId": "EV-281",
+      "pickupHubId": "H04",
+      "startedMinutesAgo": 29
+    },
+    {
+      "studentId": "U-BG-016",
+      "vehicleId": "EV-282",
+      "pickupHubId": "H05",
+      "startedMinutesAgo": 14
+    },
+    {
+      "studentId": "U-BG-017",
+      "vehicleId": "EV-283",
+      "pickupHubId": "H06",
+      "startedMinutesAgo": 13
+    },
+    {
+      "studentId": "U-BG-018",
+      "vehicleId": "EV-284",
+      "pickupHubId": "H07",
+      "startedMinutesAgo": 6
+    },
+    {
+      "studentId": "U-BG-019",
+      "vehicleId": "EV-285",
+      "pickupHubId": "H08",
+      "startedMinutesAgo": 14
+    },
+    {
+      "studentId": "U-BG-020",
+      "vehicleId": "EV-286",
+      "pickupHubId": "H09",
+      "startedMinutesAgo": 7
+    },
+    {
+      "studentId": "U-BG-021",
+      "vehicleId": "EV-287",
+      "pickupHubId": "H10",
+      "startedMinutesAgo": 33
+    },
+    {
+      "studentId": "U-BG-022",
+      "vehicleId": "EB-477",
+      "pickupHubId": "H11",
+      "startedMinutesAgo": 45
+    },
+    {
+      "studentId": "U-BG-023",
+      "vehicleId": "EB-478",
+      "pickupHubId": "H12",
+      "startedMinutesAgo": 47
+    },
+    {
+      "studentId": "U-BG-024",
+      "vehicleId": "EV-288",
+      "pickupHubId": "H01",
+      "startedMinutesAgo": 30
+    },
+    {
+      "studentId": "U-BG-025",
+      "vehicleId": "EB-479",
+      "pickupHubId": "H02",
+      "startedMinutesAgo": 54
+    },
+    {
+      "studentId": "U-BG-026",
+      "vehicleId": "EV-289",
+      "pickupHubId": "H03",
+      "startedMinutesAgo": 20
+    },
+    {
+      "studentId": "U-BG-027",
+      "vehicleId": "EV-290",
+      "pickupHubId": "H04",
+      "startedMinutesAgo": 24
+    },
+    {
+      "studentId": "U-BG-028",
+      "vehicleId": "EV-291",
+      "pickupHubId": "H05",
+      "startedMinutesAgo": 42
+    },
+    {
+      "studentId": "U-BG-029",
+      "vehicleId": "EV-292",
+      "pickupHubId": "H06",
+      "startedMinutesAgo": 19
+    },
+    {
+      "studentId": "U-BG-030",
+      "vehicleId": "EV-293",
+      "pickupHubId": "H07",
+      "startedMinutesAgo": 42
+    },
+    {
+      "studentId": "U-BG-031",
+      "vehicleId": "EB-480",
+      "pickupHubId": "H08",
+      "startedMinutesAgo": 7
+    },
+    {
+      "studentId": "U-BG-032",
+      "vehicleId": "EV-294",
+      "pickupHubId": "H09",
+      "startedMinutesAgo": 9
+    },
+    {
+      "studentId": "U-BG-033",
+      "vehicleId": "EV-295",
+      "pickupHubId": "H10",
+      "startedMinutesAgo": 24
+    },
+    {
+      "studentId": "U-BG-034",
+      "vehicleId": "EB-481",
+      "pickupHubId": "H11",
+      "startedMinutesAgo": 52
+    },
+    {
+      "studentId": "U-BG-035",
+      "vehicleId": "EV-296",
+      "pickupHubId": "H12",
+      "startedMinutesAgo": 11
+    },
+    {
+      "studentId": "U-BG-036",
+      "vehicleId": "EV-297",
+      "pickupHubId": "H01",
+      "startedMinutesAgo": 25
+    },
+    {
+      "studentId": "U-BG-037",
+      "vehicleId": "EB-482",
+      "pickupHubId": "H02",
+      "startedMinutesAgo": 39
+    },
+    {
+      "studentId": "U-BG-038",
+      "vehicleId": "EB-483",
+      "pickupHubId": "H03",
+      "startedMinutesAgo": 47
+    },
+    {
+      "studentId": "U-BG-039",
+      "vehicleId": "EV-298",
+      "pickupHubId": "H04",
+      "startedMinutesAgo": 39
+    },
+    {
+      "studentId": "U-BG-040",
+      "vehicleId": "EB-484",
+      "pickupHubId": "H05",
+      "startedMinutesAgo": 34
+    },
+    {
+      "studentId": "U-BG-041",
+      "vehicleId": "EB-485",
+      "pickupHubId": "H06",
+      "startedMinutesAgo": 33
+    },
+    {
+      "studentId": "U-BG-042",
+      "vehicleId": "EB-486",
+      "pickupHubId": "H07",
+      "startedMinutesAgo": 45
+    },
+    {
+      "studentId": "U-BG-043",
+      "vehicleId": "EV-299",
+      "pickupHubId": "H08",
+      "startedMinutesAgo": 46
+    },
+    {
+      "studentId": "U-BG-044",
+      "vehicleId": "EB-487",
+      "pickupHubId": "H09",
+      "startedMinutesAgo": 9
+    },
+    {
+      "studentId": "U-BG-045",
+      "vehicleId": "EB-488",
+      "pickupHubId": "H10",
+      "startedMinutesAgo": 3
+    },
+    {
+      "studentId": "U-BG-046",
+      "vehicleId": "EV-300",
+      "pickupHubId": "H11",
+      "startedMinutesAgo": 15
+    },
+    {
+      "studentId": "U-BG-047",
+      "vehicleId": "EV-301",
+      "pickupHubId": "H12",
+      "startedMinutesAgo": 49
+    },
+    {
+      "studentId": "U-BG-048",
+      "vehicleId": "EB-489",
+      "pickupHubId": "H01",
+      "startedMinutesAgo": 28
+    },
+    {
+      "studentId": "U-BG-049",
+      "vehicleId": "EB-490",
+      "pickupHubId": "H02",
+      "startedMinutesAgo": 53
+    },
+    {
+      "studentId": "U-BG-050",
+      "vehicleId": "EV-302",
+      "pickupHubId": "H03",
+      "startedMinutesAgo": 31
+    },
+    {
+      "studentId": "U-BG-051",
+      "vehicleId": "EB-491",
+      "pickupHubId": "H04",
+      "startedMinutesAgo": 53
+    },
+    {
+      "studentId": "U-BG-052",
+      "vehicleId": "EV-303",
+      "pickupHubId": "H05",
+      "startedMinutesAgo": 52
+    },
+    {
+      "studentId": "U-BG-053",
+      "vehicleId": "EB-492",
+      "pickupHubId": "H06",
+      "startedMinutesAgo": 43
+    },
+    {
+      "studentId": "U-BG-054",
+      "vehicleId": "EB-493",
+      "pickupHubId": "H07",
+      "startedMinutesAgo": 37
+    },
+    {
+      "studentId": "U-BG-055",
+      "vehicleId": "EV-304",
+      "pickupHubId": "H08",
+      "startedMinutesAgo": 50
+    },
+    {
+      "studentId": "U-BG-056",
+      "vehicleId": "EV-305",
+      "pickupHubId": "H09",
+      "startedMinutesAgo": 48
+    },
+    {
+      "studentId": "U-BG-057",
+      "vehicleId": "EB-494",
+      "pickupHubId": "H10",
+      "startedMinutesAgo": 23
+    },
+    {
+      "studentId": "U-BG-058",
+      "vehicleId": "EV-306",
+      "pickupHubId": "H11",
+      "startedMinutesAgo": 46
+    },
+    {
+      "studentId": "U-BG-059",
+      "vehicleId": "EV-307",
+      "pickupHubId": "H12",
+      "startedMinutesAgo": 38
+    },
+    {
+      "studentId": "U-BG-060",
+      "vehicleId": "EV-308",
+      "pickupHubId": "H01",
+      "startedMinutesAgo": 14
+    }
+  ],
+  "rentalHistory": [
+    {
+      "studentId": "U-SV-001",
+      "vehicleId": "EB-031",
+      "pickupHubId": "H02",
+      "returnHubId": "H01",
+      "endedMinutesAgo": 1460,
+      "durationMinutes": 18,
+      "distanceKm": 2.6
+    },
+    {
+      "studentId": "U-SV-001",
+      "vehicleId": "EV-012",
+      "pickupHubId": "H01",
+      "returnHubId": "H04",
+      "endedMinutesAgo": 2890,
+      "durationMinutes": 24,
+      "distanceKm": 4.1
+    }
+  ],
+  "incidents": [
+    {
+      "id": "SC-0136",
+      "hubId": "H05",
+      "resourceId": "EV-090",
+      "resourceType": "SHARED_VEHICLE",
+      "faultType": "VEHICLE_DAMAGE",
+      "description": "Đèn pha không sáng, phanh sau mòn. Đã giao kỹ thuật kiểm tra.",
+      "reportedBy": "UC08 · Sinh viên 014",
+      "createdMinutesAgo": 180,
+      "status": "IN_PROGRESS",
+      "priority": "NORMAL",
+      "staffId": "NV-03"
+    },
+    {
+      "id": "SC-0137",
+      "hubId": "H05",
+      "resourceId": "CS-06",
+      "resourceType": "CHARGING_POINT",
+      "faultType": "CHARGER_FAILURE",
+      "description": "Cổng sạc CS-06 báo lỗi quá nhiệt, đã ngắt nguồn.",
+      "reportedBy": "AUTO-07",
+      "createdMinutesAgo": 140,
+      "status": "IN_PROGRESS",
+      "priority": "HIGH",
+      "staffId": "NV-03"
+    },
+    {
+      "id": "SC-0138",
+      "hubId": "H02",
+      "resourceId": "EB-072",
+      "resourceType": "SHARED_VEHICLE",
+      "faultType": "LOCK_UNLOCK_FAILURE",
+      "description": "Khóa LK-EB-072 không phản hồi lệnh khóa sau 2 lần gửi.",
+      "reportedBy": "AUTO-07",
+      "createdMinutesAgo": 36,
+      "status": "OPEN",
+      "priority": "LOW"
+    },
+    {
+      "id": "SC-0139",
+      "hubId": "H01",
+      "resourceId": "XE-108",
+      "resourceType": "SHARED_VEHICLE",
+      "faultType": "VEHICLE_DAMAGE",
+      "description": "Phanh trước không ăn, có tiếng kêu khi bóp phanh. Sinh viên đã trả xe tại Hub và gửi báo hỏng.",
+      "reportedBy": "UC08 · Sinh viên 027",
+      "createdMinutesAgo": 27,
+      "status": "OPEN",
+      "priority": "HIGH"
+    },
+    {
+      "id": "SC-0140",
+      "hubId": "H11",
+      "resourceId": "GW-H11",
+      "resourceType": "PARKING_SLOT",
+      "faultType": "IOT_CONNECTION_LOSS",
+      "description": "Bộ thu phát cảm biến chỗ đỗ GW-H11 mất tín hiệu khoảng 3 phút.",
+      "reportedBy": "AUTO-07",
+      "createdMinutesAgo": 22,
+      "status": "OPEN",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "SC-0141",
+      "hubId": "H08",
+      "resourceId": "XE-014",
+      "resourceType": "SHARED_VEHICLE",
+      "faultType": "LOCK_UNLOCK_FAILURE",
+      "description": "Mở khóa XE-014 thất bại sau 2 lần gửi lệnh (khóa LK-XE-014).",
+      "reportedBy": "AUTO-07",
+      "createdMinutesAgo": 19,
+      "status": "OPEN",
+      "priority": "HIGH"
+    },
+    {
+      "id": "SC-0142",
+      "hubId": "H05",
+      "resourceId": "CS-05",
+      "resourceType": "CHARGING_POINT",
+      "faultType": "CHARGER_FAILURE",
+      "description": "Cổng sạc CS-05 ngừng cấp điện giữa phiên sạc.",
+      "reportedBy": "AUTO-07",
+      "createdMinutesAgo": 17,
+      "status": "OPEN",
+      "priority": "URGENT"
+    },
+    {
+      "id": "SC-0130",
+      "hubId": "H07",
+      "resourceId": "EV-101",
+      "resourceType": "SHARED_VEHICLE",
+      "faultType": "VEHICLE_DAMAGE",
+      "description": "Gương chiếu hậu bị gãy, đã thay.",
+      "reportedBy": "UC08 · Sinh viên 003",
+      "createdMinutesAgo": 600,
+      "status": "RESOLVED",
+      "priority": "LOW",
+      "staffId": "NV-02"
+    },
+    {
+      "id": "SC-0131",
+      "hubId": "H09",
+      "resourceId": "GW-H09",
+      "resourceType": "PARKING_SLOT",
+      "faultType": "IOT_CONNECTION_LOSS",
+      "description": "Mất kết nối ngắn, đã tự khôi phục.",
+      "reportedBy": "AUTO-07",
+      "createdMinutesAgo": 540,
+      "status": "RESOLVED",
+      "priority": "NORMAL"
+    }
+  ],
+  "transferHistory": [
+    {
+      "id": "DP-HIST-003",
+      "sourceHubId": "H04",
+      "targetHubId": "H01",
+      "vehicleCount": 4,
+      "priority": "NORMAL",
+      "staffId": "NV-02",
+      "createdMinutesAgo": 200,
+      "completedMinutesAgo": 150
+    },
+    {
+      "id": "DP-HIST-002",
+      "sourceHubId": "H12",
+      "targetHubId": "H07",
+      "vehicleCount": 3,
+      "priority": "NORMAL",
+      "staffId": "NV-01",
+      "createdMinutesAgo": 320,
+      "completedMinutesAgo": 280
+    }
+  ]
+}

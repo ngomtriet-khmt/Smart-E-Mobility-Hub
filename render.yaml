@@ -1,0 +1,19 @@
+# Render Blueprint: tạo 1 web service chạy cả server và What-if Engine (xem Dockerfile).
+services:
+  - type: web
+    name: ehub-server
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: TZ
+        value: Asia/Ho_Chi_Minh
+      - key: SIMULATION_BASE_URL
+        value: http://127.0.0.1:8000
+      # Có thể thay * bằng 2 link Cloudflare Pages, cách nhau bằng dấu phẩy
+      - key: CORS_ORIGINS
+        value: "*"

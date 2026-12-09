@@ -1,0 +1,15 @@
+**/node_modules
+**/dist
+**/.expo
+**/web-build
+**/__pycache__
+**/.pytest_cache
+**/.venv
+**/*.tsbuildinfo
+**/.env
+.git
+operator-portal
+student-app
+ui-common
+docs
+simulation-engine/tests

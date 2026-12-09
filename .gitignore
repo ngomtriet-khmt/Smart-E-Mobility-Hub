@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build
+dist/
+web-build/
+.expo/
+*.tsbuildinfo
+
+# Env
+.env
+!.env.example
+
+# Logs, OS
+*.log
+.DS_Store
+Thumbs.db
